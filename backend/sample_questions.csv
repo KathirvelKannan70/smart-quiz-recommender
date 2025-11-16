@@ -1,0 +1,151 @@
+qno,question,optionA,optionB,optionC,optionD,answer,topic,difficulty
+1,Which of the following is a process in execution?,Program,Instruction,Job,Process,Process,Process and Threads,Easy
+2,Which of the following is NOT a state of a process?,Running,Waiting,Ready,Blocked Ready,Blocked Ready,Process and Threads,Easy
+3,The Process Control Block (PCB) does not contain:,Process state,Program counter,CPU registers,Compiler information,Compiler information,Process and Threads,Easy
+4,Which of the following is a thread property?,Independent address space,Shared code and data,Separate code,Separate data,Shared code and data,Process and Threads,Easy
+5,Which of these is used to uniquely identify a process?,Process Control Block,Process ID,Thread ID,Program Counter,Process ID,Process and Threads,Easy
+6,Context switching time is considered as:,Useful work,Overhead,Deadlock,Multiprogramming,Overhead,Process and Threads,Easy
+7,Threads share which of the following?,Heap,Registers,Program counter,Stack,Heap,Process and Threads,Easy
+8,Which of the following allows execution of multiple threads in parallel?,Single-core CPU,Multithreading,Deadlock,Semaphore,Multithreading,Process and Threads,Easy
+9,Which of the following is responsible for context switching?,Compiler,CPU,Operating System,Assembler,Operating System,Process and Threads,Easy
+10,What does a process contain?,Only code,Code and data,"Code, data, resources",Only resources,"Code, data, resources",Process and Threads,Easy
+11,"In a multithreaded process, threads share:",Stack,Registers,Address space,Program counter,Address space,Process and Threads,Medium
+12,Which scheduling algorithm is used for threads in user-level threading?,OS decides,Thread library decides,CPU decides,Kernel decides,Thread library decides,Process and Threads,Medium
+13,Which one is true for a process?,Has multiple program counters,Has single program counter,No program counter,Program counter not needed,Has single program counter,Process and Threads,Medium
+14,Which thread model provides better concurrency?,Many-to-one,One-to-one,Many-to-many,Single,Many-to-many,Process and Threads,Medium
+15,What happens during context switching?,Save process state,Load process state,Both save and load process state,Delete process state,Both save and load process state,Process and Threads,Medium
+16,Which of the following is NOT true about threads?,They reduce context switching overhead,They share code and data,They require more memory than processes,They can run in parallel,They require more memory than processes,Process and Threads,Medium
+17,Which of these is true for kernel-level threads?,Faster context switch,More overhead,No OS support needed,All threads blocked if one blocks,More overhead,Process and Threads,Medium
+18,What is the main benefit of threads?,Increase memory usage,Reduce responsiveness,Efficient CPU utilization,Complicate scheduling,Efficient CPU utilization,Process and Threads,Medium
+19,Which process state indicates the process is waiting for CPU?,Running,Blocked,Ready,Suspended,Ready,Process and Threads,Medium
+20,Which of these thread libraries is used in UNIX systems?,POSIX Pthreads,Win32,Java threads,LinuxThreads,POSIX Pthreads,Process and Threads,Medium
+21,Which of these is NOT an advantage of multithreading?,Responsiveness,Resource sharing,Scalability,Deadlock prevention,Deadlock prevention,Process and Threads,Hard
+22,What is the main disadvantage of user-level threads?,High cost,Complex to manage,Blocking system calls block all threads,Cannot share memory,Blocking system calls block all threads,Process and Threads,Hard
+23,Which of these models maps multiple user threads to fewer or equal number of kernel threads?,Many-to-one,One-to-one,Many-to-many,One-to-many,Many-to-many,Process and Threads,Hard
+24,Which of the following is NOT included in thread context?,Program counter,Registers,Stack pointer,Page table,Page table,Process and Threads,Hard
+25,Which type of thread library is faster?,User-level thread library,Kernel-level thread library,Both same,Depends on OS,User-level thread library,Process and Threads,Hard
+26,What is true about lightweight processes (LWP)?,Implemented at user level,Implemented at kernel level,Slower than processes,Do not need scheduling,Implemented at kernel level,Process and Threads,Hard
+27,What happens if one kernel-level thread blocks?,All threads block,Only that thread blocks,All processes block,Deadlock occurs,Only that thread blocks,Process and Threads,Hard
+28,Which of these is NOT true about context switching?,It requires saving PCB,It is pure overhead,It improves throughput,It involves registers saving,It improves throughput,Process and Threads,Hard
+29,Which of the following allows true parallelism on multicore systems?,Single-threaded process,User-level threads,Kernel-level threads,None,Kernel-level threads,Process and Threads,Hard
+30,What is the major challenge in multithreaded programming?,Ease of coding,Synchronization,Faster execution,Lack of responsiveness,Synchronization,Process and Threads,Hard
+31,Which of the following is a non-preemptive CPU scheduling algorithm?,Round Robin,FCFS,SRTF,Priority Scheduling,FCFS,CPU Scheduling,Easy
+32,"In Round Robin scheduling, the performance largely depends on what parameter?",Burst Time,Time Quantum,Priority,Arrival Time,Time Quantum,CPU Scheduling,Easy
+33,The SJF scheduling algorithm may cause which problem?,Starvation,Deadlock,Thrashing,Context Switching,Starvation,CPU Scheduling,Easy
+34,Which scheduling algorithm is ideal for minimizing average waiting time?,SJF,FCFS,Round Robin,Priority,SJF,CPU Scheduling,Easy
+35,"In Priority scheduling, a low priority process may wait indefinitely. This problem is called?",Thrashing,Aging,Starvation,Blocking,Starvation,CPU Scheduling,Easy
+36,Which algorithm gives equal importance to all processes?,SJF,FCFS,Round Robin,Priority,Round Robin,CPU Scheduling,Easy
+37,Turnaround time is equal to?,Waiting Time + Burst Time,Response Time + Waiting Time,Arrival Time - Finish Time,Burst Time + Response Time,Waiting Time + Burst Time,CPU Scheduling,Easy
+38,Which metric measures the responsiveness of a scheduling algorithm?,Waiting Time,Response Time,Throughput,Turnaround Time,Response Time,CPU Scheduling,Easy
+39,"In preemptive scheduling, the CPU can be taken away from a process?",Only after completion,At any time,Only if process requests,Never,At any time,CPU Scheduling,Easy
+40,Which scheduling algorithm is most suitable for real-time systems?,FCFS,Round Robin,Priority,SJF,Priority,CPU Scheduling,Easy
+41,Which CPU scheduling algorithm suffers the convoy effect?,SJF,Round Robin,FCFS,Priority,FCFS,CPU Scheduling,Medium
+42,"In SRTF scheduling, the decision to preempt is based on?",Arrival Time,Remaining Burst Time,Priority,Context Switch,Remaining Burst Time,CPU Scheduling,Medium
+43,What does throughput measure?,Processes per unit time,Time to complete a process,CPU utilization,Waiting time,Processes per unit time,CPU Scheduling,Medium
+44,Which of these is true for Round Robin scheduling?,Each process gets equal share of CPU,It reduces context switches,Long jobs finish first,It prevents starvation completely,Each process gets equal share of CPU,CPU Scheduling,Medium
+45,A Gantt chart is useful in analyzing?,Deadlocks,Scheduling performance,Paging,Virtual Memory,Scheduling performance,CPU Scheduling,Medium
+46,"In Priority scheduling, starvation can be avoided by?",Preemption,Aging,Context Switching,Larger Quantum,Aging,CPU Scheduling,Medium
+47,Which factor does NOT affect scheduling?,Burst Time,Priority,Arrival Time,Cache Size,Cache Size,CPU Scheduling,Medium
+48,CPU utilization is maximized when?,Processes are I/O bound,Processes are CPU bound,Both CPU and I/O bound mix,None of these,Both CPU and I/O bound mix,CPU Scheduling,Medium
+49,Which scheduling method may lead to high context switching overhead?,SJF,Round Robin,FCFS,Priority,Round Robin,CPU Scheduling,Medium
+50,"In multiprogramming, scheduling improves?",I/O Utilization,CPU Utilization,Both CPU and I/O,None,Both CPU and I/O,CPU Scheduling,Medium
+51,Which scheduling algorithm is fair to all processes but may cause high turnaround time?,Round Robin,Priority,SJF,FCFS,Round Robin,CPU Scheduling,Hard
+52,In which case is SJF scheduling optimal?,Identical arrival times,Varying arrival times,Preemptive conditions,Context switch negligible,Identical arrival times,CPU Scheduling,Hard
+53,Which metric is considered most important for interactive systems?,Turnaround Time,Waiting Time,Response Time,Throughput,Response Time,CPU Scheduling,Hard
+54,Multilevel Queue scheduling divides processes on the basis of?,Priority,Arrival time,Process type,Burst time,Process type,CPU Scheduling,Hard
+55,"In Multilevel Feedback Queue scheduling, a process can?",Move between queues,Stay in one queue forever,Get blocked indefinitely,Only move up,Move between queues,CPU Scheduling,Hard
+56,Which is a disadvantage of Priority scheduling?,Starvation,Aging,Less throughput,Less context switching,Starvation,CPU Scheduling,Hard
+57,Which scheduling algorithm is a hybrid of SJF and Round Robin?,Multilevel Feedback Queue,Multilevel Queue,Priority,FCFS,Multilevel Feedback Queue,CPU Scheduling,Hard
+58,The dispatch latency is?,Time for context switch,Time for I/O request,Time for process creation,Time to terminate process,Time for context switch,CPU Scheduling,Hard
+59,"For real-time systems, which is critical?",High throughput,Low turnaround time,Meeting deadlines,Aging,Meeting deadlines,CPU Scheduling,Hard
+60,Which is true about Earliest Deadline First (EDF) scheduling?,It is non-preemptive,It is optimal for uniprocessor,It cannot handle real-time tasks,It is same as FCFS,It is optimal for uniprocessor,CPU Scheduling,Hard
+61,What is a deadlock in an operating system?,A process waits indefinitely,Processes share resources fairly,CPU is overloaded,Disk is full,A process waits indefinitely,Deadlock,Easy
+62,Which of the following is not a necessary condition for deadlock?,Mutual exclusion,Hold and wait,No preemption,Round-robin scheduling,Round-robin scheduling,Deadlock,Easy
+63,Deadlock can be prevented by,Breaking one of the necessary conditions,Increasing CPU speed,Using more memory,Running fewer processes,Breaking one of the necessary conditions,Deadlock,Easy
+64,Which graph model is used to represent deadlocks?,Resource Allocation Graph,Binary Tree,Linked List,Process Queue,Resource Allocation Graph,Deadlock,Easy
+65,Which of the following is a recovery method from deadlock?,Process termination,Process suspension,Increasing priority,File compression,Process termination,Deadlock,Easy
+66,What does �circular wait� mean in deadlock?,Each process waits for a resource held by another process,One process runs in a loop,CPU cycles are wasted,Multiple queues are linked circularly,Each process waits for a resource held by another process,Deadlock,Easy
+67,Deadlock can occur in,Multiprogramming systems,Single-user systems only,Systems without processes,Systems without resources,Multiprogramming systems,Deadlock,Easy
+68,Which of the following avoids deadlock?,Banker's Algorithm,Round robin scheduling,FIFO scheduling,LRU paging,Banker's Algorithm,Deadlock,Easy
+69,Starvation differs from deadlock because,Starvation may be resolved with scheduling,Starvation is permanent,Deadlock is temporary,Starvation uses more memory,Starvation may be resolved with scheduling,Deadlock,Easy
+70,Which one is an example of a deadlock?,Two trains waiting on the same track,A process completing execution,A CPU executing instructions,A disk storing data,Two trains waiting on the same track,Deadlock,Easy
+71,What is the deadlock detection method based on?,Resource allocation graph,Paging,Segmentation,Swapping,Resource allocation graph,Deadlock,Medium
+72,What is the role of the �wait-for graph�?,Detects deadlock among processes,Tracks CPU burst time,Tracks I/O usage,Manages paging,Detects deadlock among processes,Deadlock,Medium
+73,Which condition ensures no deadlock occurs?,At least one condition for deadlock is broken,All processes use resources fairly,Processes are restarted frequently,The system uses more RAM,At least one condition for deadlock is broken,Deadlock,Medium
+74,Deadlock detection in a single-instance resource type reduces to,Cycle detection in graph,DFS traversal,BFS traversal,Sorting nodes,Cycle detection in graph,Deadlock,Medium
+75,What is �unsafe state� in deadlock avoidance?,System may enter deadlock if allocation proceeds,System will never deadlock,System runs out of memory,Process terminates abnormally,System may enter deadlock if allocation proceeds,Deadlock,Medium
+76,Which technique is most common for deadlock prevention?,Resource ordering,Virtual memory,Time-sharing,Priority scheduling,Resource ordering,Deadlock,Medium
+77,What is the main drawback of deadlock prevention?,Low resource utilization,High throughput,Simple implementation,Low latency,Low resource utilization,Deadlock,Medium
+78,Which algorithm is used in banker's algorithm?,Safety algorithm,Shortest job next,Round robin,FIFO,Safety algorithm,Deadlock,Medium
+79,A system is in safe state if,There exists a safe sequence,CPU utilization is maximum,Memory is fully used,No process is waiting,There exists a safe sequence,Deadlock,Medium
+80,What happens if a deadlock is detected?,System must recover by killing processes or preempting resources,System continues execution,Deadlock resolves automatically,OS ignores it,System must recover by killing processes or preempting resources,Deadlock,Medium
+81,What is the time complexity of deadlock detection in wait-for graphs with n processes?,O(n^2),O(n log n),O(n),O(1),O(n^2),Deadlock,Hard
+82,Banker's algorithm requires knowledge of,Maximum demand of each process,CPU burst time,Page faults,Disk speed,Maximum demand of each process,Deadlock,Hard
+83,"In deadlock detection, what does a cycle in wait-for graph indicate?",Deadlock has occurred,Deadlock may occur in future,System is safe,System is idle,Deadlock has occurred,Deadlock,Hard
+84,Which is more restrictive: Deadlock prevention or avoidance?,Deadlock prevention,Deadlock avoidance,Both are same,Neither,Deadlock prevention,Deadlock,Hard
+85,Which recovery technique might lead to starvation?,Resource preemption,Process termination,Process suspension,Increasing priority,Resource preemption,Deadlock,Hard
+86,Which scheduling method may increase deadlock chances?,Priority scheduling,Round robin,FCFS,SJF,Priority scheduling,Deadlock,Hard
+87,Which one is not a deadlock handling method?,Deadlock masking,Deadlock prevention,Deadlock detection,Deadlock avoidance,Deadlock masking,Deadlock,Hard
+88,Which algorithm is used in multiple-instance resource type deadlock detection?,Banker's detection algorithm,DFS algorithm,Page replacement,FIFO,Banker's detection algorithm,Deadlock,Hard
+89,What is the main disadvantage of detection and recovery?,High overhead,Simple implementation,High throughput,Better resource utilization,High overhead,Deadlock,Hard
+90,Which approach is least practical in real systems?,Deadlock prevention,Deadlock avoidance,Deadlock detection and recovery,Ignoring deadlocks,Ignoring deadlocks,Deadlock,Hard
+91,Which of the following is used to allocate memory dynamically in OS?,Paging,Segmentation,Swapping,Contiguous allocation,Paging,Memory and Disk Management,Easy
+92,"In paging, the unit of information transferred between main memory and disk is called?",Page,Segment,Block,Frame,Page,Memory and Disk Management,Easy
+93,Which replacement policy suffers from Belady�s anomaly?,LRU,FIFO,Optimal,Clock,FIFO,Memory and Disk Management,Easy
+94,Thrashing occurs when?,CPU utilization increases,Excessive paging,Too many processes suspended,Disk is idle,Excessive paging,Memory and Disk Management,Easy
+95,Which memory management scheme uses variable partition sizes?,Paging,Segmentation,Fixed partitioning,Demand paging,Segmentation,Memory and Disk Management,Easy
+96,What is the fixed size block in paging called?,Segment,Frame,Partition,Page table,Frame,Memory and Disk Management,Easy
+97,Which of the following is not a disk scheduling algorithm?,FCFS,SSTF,SCAN,FIFO,FIFO,Memory and Disk Management,Easy
+98,Which disk scheduling algorithm provides the best throughput?,FCFS,SSTF,SCAN,C-SCAN,SSTF,Memory and Disk Management,Easy
+99,"In demand paging, a page fault occurs when?",Page is not found in memory,Page is found in memory,CPU idle,Disk is busy,Page is not found in memory,Memory and Disk Management,Easy
+100,Which replacement algorithm is theoretically optimal but impractical?,FIFO,Optimal,LRU,Clock,Optimal,Memory and Disk Management,Easy
+101,What is the purpose of the TLB?,Increase disk speed,Reduce page table access time,Manage cache,Handle interrupts,Reduce page table access time,Memory and Disk Management,Medium
+102,What is internal fragmentation?,Unused memory inside allocated space,Free space outside partitions,Memory swap overhead,Disk fragmentation,Unused memory inside allocated space,Memory and Disk Management,Medium
+103,Which disk scheduling algorithm prevents starvation?,SSTF,SCAN,FCFS,Random,SCAN,Memory and Disk Management,Medium
+104,Which of the following causes external fragmentation?,Segmentation,Paging,Fixed partitioning,Swapping,Fixed partitioning,Memory and Disk Management,Medium
+105,Which algorithm approximates LRU?,FIFO,Second chance,Optimal,SCAN,Second chance,Memory and Disk Management,Medium
+106,The average seek time in SSTF is usually?,More than FCFS,Less than FCFS,Equal to FCFS,Random,Less than FCFS,Memory and Disk Management,Medium
+107,Which table stores mapping from virtual to physical addresses?,Process control block,Page table,Ready queue,TLB,Page table,Memory and Disk Management,Medium
+108,Which disk scheduling algorithm is also called the elevator algorithm?,FCFS,SSTF,SCAN,C-SCAN,SCAN,Memory and Disk Management,Medium
+109,The working set model is used for?,CPU scheduling,Page replacement,Disk allocation,Deadlock avoidance,Page replacement,Memory and Disk Management,Medium
+110,The modified clock algorithm is used in?,CPU scheduling,Disk scheduling,Page replacement,Segmentation,Page replacement,Memory and Disk Management,Medium
+111,Which algorithm may cause starvation in disk scheduling?,FCFS,SSTF,SCAN,C-SCAN,SSTF,Memory and Disk Management,Hard
+112,Which of the following is a cause of thrashing?,Low degree of multiprogramming,High degree of multiprogramming,Idle CPU,Large memory,High degree of multiprogramming,Memory and Disk Management,Hard
+113,"In segmentation, each segment has?",Fixed size,Variable size,Equal size,Disk block size,Variable size,Memory and Disk Management,Hard
+114,Which memory allocation strategy suffers from external fragmentation the most?,First fit,Best fit,Worst fit,Paging,Best fit,Memory and Disk Management,Hard
+115,Which replacement algorithm performs best when access pattern is known in advance?,FIFO,Optimal,LRU,Random,Optimal,Memory and Disk Management,Hard
+116,Which of the following is true about demand paging?,Uses pre-paging,Loads page only when needed,Never causes page faults,Always prefetches pages,Loads page only when needed,Memory and Disk Management,Hard
+117,Disk latency consists of seek time and?,Paging time,Rotational latency,Page fault time,Fragmentation time,Rotational latency,Memory and Disk Management,Hard
+118,"In paging, the effective memory access time (EAT) depends on?",Page fault rate,Disk scheduling,Context switching,CPU utilization,Page fault rate,Memory and Disk Management,Hard
+119,Which algorithm gives the minimum number of page faults?,FIFO,LRU,Optimal,Random,Optimal,Memory and Disk Management,Hard
+120,Which of the following reduces external fragmentation completely?,Paging,Segmentation,First fit,Best fit,Paging,Memory and Disk Management,Hard
+121,What is multithreading?,Process creation,Multiple threads within a process,Multiple processes running,None,Multiple threads within a process,Multithreading,Easy
+122,Which library supports multithreading in C?,stdio.h,pthread.h,stdlib.h,string.h,pthread.h,Multithreading,Easy
+123,Threads share which of the following?,Stack,Heap,Registers,Program Counter,Heap,Multithreading,Easy
+124,Which type of threads are managed by the operating system?,User-level,Kernel-level,Hybrid,None,Kernel-level,Multithreading,Easy
+125,"In Java, which method starts a thread?",run(),start(),init(),execute(),start(),Multithreading,Easy
+126,Context switch between threads is usually?,Faster than processes,Slower than processes,Same as processes,Not possible,Faster than processes,Multithreading,Easy
+127,Which scheduling is common in threads?,Round Robin,FCFS,LIFO,None,Round Robin,Multithreading,Easy
+128,What do threads not share?,Code,Data,Stack,Open files,Stack,Multithreading,Easy
+129,Which is not an advantage of multithreading?,Resource sharing,Faster execution,Easier debugging,Responsiveness,Easier debugging,Multithreading,Easy
+130,Which function creates a new thread in pthreads?,pthread_create,pthread_run,thread_new,thread_start,pthread_create,Multithreading,Easy
+131,Which model maps many user threads to one kernel thread?,One-to-One,Many-to-One,Many-to-Many,None,Many-to-One,Multithreading,Medium
+132,Which threading model provides best concurrency?,Many-to-One,One-to-One,Many-to-Many,None,One-to-One,Multithreading,Medium
+133,Java threads are implemented using?,Green threads,Native threads,Both,None,Native threads,Multithreading,Medium
+134,Which state is a thread in after calling start()?,Runnable,Running,Waiting,Terminated,Runnable,Multithreading,Medium
+135,Which function waits for a thread to finish in pthreads?,pthread_join,pthread_wait,pthread_sync,pthread_exit,pthread_join,Multithreading,Medium
+136,What happens if run() is called directly instead of start()?,New thread is created,run() runs in same thread,Error occurs,None,run() runs in same thread,Multithreading,Medium
+137,Which scheduling policy can lead to starvation in multithreading?,Priority,Round Robin,FCFS,Random,Priority,Multithreading,Medium
+138,Threads improve which performance factor?,Throughput,Memory,Disk speed,None,Throughput,Multithreading,Medium
+139,Which data structure manages threads in OS?,PCB,TCB,Queue,Stack,TCB,Multithreading,Medium
+140,Which of the following ensures mutual exclusion among threads?,Mutex,Semaphore,Monitor,All,All,Multithreading,Medium
+141,Deadlocks in threads are more likely due to?,Shared memory,Separate stacks,Separate PCs,Independent execution,Shared memory,Multithreading,Hard
+142,What is a race condition?,Controlled execution,Unpredictable results due to concurrency,Safe synchronization,None,Unpredictable results due to concurrency,Multithreading,Hard
+143,Which approach can avoid race conditions?,Locks,No synchronization,Multithreading,Multiprocessing,Locks,Multithreading,Hard
+144,Which scheduling favors interactive thread responsiveness?,Round Robin,FIFO,SJF,Random,Round Robin,Multithreading,Hard
+145,Thread pools are used to?,Increase memory usage,Reduce thread creation overhead,Delay execution,None,Reduce thread creation overhead,Multithreading,Hard
+146,"In pthreads, which function terminates a thread?",pthread_end,pthread_exit,pthread_kill,pthread_stop,pthread_exit,Multithreading,Hard
+147,Which thread state cannot be interrupted?,Running,Waiting,Ready,Blocked,Running,Multithreading,Hard
+148,Which multithreading issue leads to unexpected results?,Synchronization,Race condition,Atomic operation,None,Race condition,Multithreading,Hard
+149,Which mechanism allows one thread to signal others?,Mutex,Condition variable,Semaphore,Deadlock,Condition variable,Multithreading,Hard
+150,Which model maps many user threads to many kernel threads?,One-to-One,Many-to-One,Many-to-Many,None,Many-to-Many,Multithreading,Hard
